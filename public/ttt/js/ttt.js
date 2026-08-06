@@ -2,11 +2,11 @@
   var playerContainer = document.querySelector("#livePlayerContainer");
   async function init() {
     const response = await fetch(
-      "https://icecast.smartdata.link/status-json.xsl"
+      "https://icecast.smartdata.link/status-json.xsl",
     );
     const data = await response.json();
     console.log(data.icestats);
-    if (data.icestats.source) {
+    if (data.icestats) {
       playerContainer.style.display = "block";
     } else {
       console.log("no live stream");
