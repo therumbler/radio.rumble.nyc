@@ -6,7 +6,7 @@
     );
     const data = await response.json();
     console.log(data.icestats);
-    if (data.icestats) {
+    if (data.icestats.source) {
       playerContainer.style.display = "block";
     } else {
       console.log("no live stream");
