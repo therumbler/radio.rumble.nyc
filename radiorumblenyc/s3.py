@@ -75,11 +75,16 @@ def _local_filepath_to_s3_filepath(filepath):
 
 def sync_web(bucket_name):
     """send web elements to s3"""
-    local_filepaths = ["./public/index.html", "./public/feed.json", "./public/feed.xml"]
+    local_filepaths = [
+        "./public/index.html",
+        "./public/feed.json",
+        "./public/feed.xml",
+        "./public/js/podcastApp.js",
+    ]
     resource = _get_s3_resource()
     for local_filepath in local_filepaths:
         filepath = _local_filepath_to_s3_filepath(local_filepath)
         obj = resource.Object(bucket_name, filepath)
         content_type = _filename_to_content_type(filepath)
-        logger.info("uploading %s  %s ...", content_type, filepath)
+        logger.info("uploading %s  %s ...", content_type, local_filepath)
         obj.upload_file(filepath, ExtraArgs={"ContentType": content_type})
