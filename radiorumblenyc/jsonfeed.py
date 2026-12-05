@@ -166,13 +166,14 @@ def _audio_path_to_json_feed_item(audio_path):
 def _json_feed_items_from_audio_paths(audio_paths):
     items = []
     for audio_path in audio_paths:
+        logger.info("processing audio_path: %s", audio_path["path"])
         item = _audio_path_to_json_feed_item(audio_path)
         if item:
             items.append(item)
     return sorted(items, key=lambda i: i["date_published"], reverse=True)
 
 
-def build_feed(audio_paths):
+def build_feed(audio_paths: list[dict]) -> dict:
     """create a JSON feed from a list of audio_paths"""
     items = _json_feed_items_from_audio_paths(audio_paths)
     feed = {
