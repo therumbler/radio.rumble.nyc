@@ -6,6 +6,21 @@
   "feed_url": "https://radio.rumble.nyc/feed.json",
   "items": [
     {
+      "id": "https://radio.rumble.nyc/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark",
+      "url": "https://radio.rumble.nyc/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark",
+      "title": "Radio Rumble Ep 11 It Is Winter So It Gets Dark",
+      "date_published": "2026-12-05T19:17:13+00:00",
+      "attachments": [
+        {
+          "url": "https://f002.backblazeb2.com/file/rumble-nyc-radio/audio/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark.mp3",
+          "mime_type": "audio/mpeg",
+          "size_in_bytes": 100818328
+        }
+      ],
+      "image": "https://radio.rumble.nyc/images/radio-rumble-ep-11-it's-winter-so-it-gets-dark.jpg",
+      "content_html": "<div id=\"https://radio.rumble.nyc/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark\" class=\"json-feed-item\">\n<h3>Radio Rumble Ep 11 It Is Winter So It Gets Dark</h3>\n<audio controls class=\"video-js\"  preload=\"metadata\" data-setup='{\"fluid\": true}' poster=\"https://radio.rumble.nyc/images/radio-rumble-ep-11-it's-winter-so-it-gets-dark.jpg\">\n    <source src=\"https://f002.backblazeb2.com/file/rumble-nyc-radio/audio/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark.mp3\" type=\"audio/mpeg\"/>\n</audio>\n<p></p>\n</div>"
+    },
+    {
       "id": "https://radio.rumble.nyc/2025/radio-rumble-ep-10-virgos-groove-2025",
       "url": "https://radio.rumble.nyc/2025/radio-rumble-ep-10-virgos-groove-2025",
       "title": "Radio Rumble Ep 10 Virgos Groove 2025",

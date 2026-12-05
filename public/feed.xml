@@ -6,6 +6,14 @@
 		<atom:link href="https://radio.rumble.nyc/feed.xml" rel="self" type="application/rss+xml" />
 		<itunes:image href="https://radio.rumble.nyc/images/radio-rumble-nyc-logo-1.png" />
 		<item>
+			<title>Radio Rumble Ep 11 It Is Winter So It Gets Dark</title>
+			<pubDate>Sat, 05 Dec 2026 19:17:13 -0000</pubDate>
+			<guid isPermaLink="false">https://radio.rumble.nyc/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark</guid>
+			<itunes:image href="https://radio.rumble.nyc/images/radio-rumble-ep-11-it's-winter-so-it-gets-dark.jpg" />
+			<enclosure url="https://f002.backblazeb2.com/file/rumble-nyc-radio/audio/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark.mp3" type="audio/mpeg" length="100818328" />
+			<media:content url="https://f002.backblazeb2.com/file/rumble-nyc-radio/audio/2026/radio-rumble-ep-11-it-is-winter-so-it-gets-dark.mp3" type="audio/mpeg" />
+		</item>
+		<item>
 			<title>Radio Rumble Ep 10 Virgos Groove 2025</title>
 			<pubDate>Sat, 16 Aug 2025 16:55:40 -0000</pubDate>
 			<guid isPermaLink="false">https://radio.rumble.nyc/2025/radio-rumble-ep-10-virgos-groove-2025</guid>
